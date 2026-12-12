@@ -2,7 +2,7 @@
 Create two PCIe IPs which connect to each others for testing.
 
 Test plan:
-PCIe_full_regression:
+PCIe_full_regression:                                                                                                                                                                                                                                                                                                             
 |                                                                                                                                                                                                                                                                                                                                 
 |-- 1. PCIe_enum_seq                                                                                                                                                                                                                                                                                                              
 |      |-- Read vendor/device ID from EP
