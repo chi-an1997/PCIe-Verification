@@ -3,21 +3,20 @@ Create two PCIe IPs which connect to each others for testing.
 
 Test plan:
 PCIe_full_regression:
-|
-|-- 1. PCIe_enum_seq
+|                                                                                                                                                                                                                                                                                                                                 
+|-- 1. PCIe_enum_seq                                                                                                                                                                                                                                                                                                              
 |      |-- Read vendor/device ID from EP
-|      |-- Enable EP Memory Space Enable and Bus Master Enable
-|      |-- Read EP Command Register
-|      |-- Set Base Address Register 0(BAR0)
-|
-|-- 2. PCIe_directed_data_seq (8 PAIRS, TAG from 0x10 to 0x17)
-|      |-- MWr  : RP -> EP
-|      |-- cplD : EP -> RP
-|
-|-- 3. PCIe_Random_Data_seq (8 PAIRS, TAG from 0x20 to 0x27)
-|      |-- Randomize MWr
-|      |-- Randomize cplD
-
+|      |-- Enable EP Memory Space Enable and Bus Master Enable                                                                                                                                                                                                                                                                    
+|      |-- Read EP Command Register                                                                                                                                                                                                                                                                                               
+|      |-- Set Base Address Register 0(BAR0)                                                                                                                                                                                                                                                                                      
+|                                                                                                                                                                                                                                                                                                                                 
+|-- 2. PCIe_directed_data_seq (8 PAIRS, TAG from 0x10 to 0x17)                                                                                                                                                                                                                                                                    
+|      |-- MWr  : RP -> EP                                                                                                                                                                                                                                                                                                        
+|      |-- cplD : EP -> RP                                                                                                                                                                                                                                                                                                        
+|                                                                                                                                                                                                                                                                                                                                 
+|-- 3. PCIe_Random_Data_seq (8 PAIRS, TAG from 0x20 to 0x27)                                                                                                                                                                                                                                                                      
+|      |-- Randomize MWr                                                                                                                                                                                                                                                                                                          
+|      |-- Randomize cplD                                                                                                                                                                                                                                                                                                          
 
 1. PCIe_enum_seq
 2. PCIe_directed_data_seq
