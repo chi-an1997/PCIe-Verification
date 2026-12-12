@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="top_uvm_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="top_uvm_tb" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="60.000000 us"></ZoomStartTime>
+      <ZoomEndTime time="94.000000 us"></ZoomEndTime>
+      <Cursor1Time time="73.441000 us"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="180"></NameColumnWidth>
+      <ValueColumnWidth column_width="160"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="20" />
+   <wvobject type="logic" fp_name="/top_uvm_tb/sys_clk">
+      <obj_property name="ElementShortName">sys_clk</obj_property>
+      <obj_property name="ObjectShortName">sys_clk</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/top_uvm_tb/sys_rst_n">
+      <obj_property name="ElementShortName">sys_rst_n</obj_property>
+      <obj_property name="ObjectShortName">sys_rst_n</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/top_uvm_tb/rp_link_up">
+      <obj_property name="ElementShortName">rp_link_up</obj_property>
+      <obj_property name="ObjectShortName">rp_link_up</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/top_uvm_tb/ep_link_up">
+      <obj_property name="ElementShortName">ep_link_up</obj_property>
+      <obj_property name="ObjectShortName">ep_link_up</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/top_uvm_tb/rp_ltssm_state">
+      <obj_property name="ElementShortName">rp_ltssm_state[5:0]</obj_property>
+      <obj_property name="ObjectShortName">rp_ltssm_state[5:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/top_uvm_tb/ep_ltssm_state">
+      <obj_property name="ElementShortName">ep_ltssm_state[5:0]</obj_property>
+      <obj_property name="ObjectShortName">ep_ltssm_state[5:0]</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/top_uvm_tb/test_pass">
+      <obj_property name="ElementShortName">test_pass</obj_property>
+      <obj_property name="ObjectShortName">test_pass</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/top_uvm_tb/test_fail">
+      <obj_property name="ElementShortName">test_fail</obj_property>
+      <obj_property name="ObjectShortName">test_fail</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/top_uvm_tb/pkt_index">
+      <obj_property name="ElementShortName">pkt_index[31:0]</obj_property>
+      <obj_property name="ObjectShortName">pkt_index[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/top_uvm_tb/rp_sent_data">
+      <obj_property name="ElementShortName">rp_sent_data[63:0]</obj_property>
+      <obj_property name="ObjectShortName">rp_sent_data[63:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/top_uvm_tb/ep_received_data">
+      <obj_property name="ElementShortName">ep_received_data[63:0]</obj_property>
+      <obj_property name="ObjectShortName">ep_received_data[63:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/top_uvm_tb/ep_sent_data">
+      <obj_property name="ElementShortName">ep_sent_data[63:0]</obj_property>
+      <obj_property name="ObjectShortName">ep_sent_data[63:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/top_uvm_tb/rp_received_data">
+      <obj_property name="ElementShortName">rp_received_data[63:0]</obj_property>
+      <obj_property name="ObjectShortName">rp_received_data[63:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/top_uvm_tb/ep_rx_pkt_count">
+      <obj_property name="ElementShortName">ep_rx_pkt_count[15:0]</obj_property>
+      <obj_property name="ObjectShortName">ep_rx_pkt_count[15:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/top_uvm_tb/rp_rx_pkt_count">
+      <obj_property name="ElementShortName">rp_rx_pkt_count[15:0]</obj_property>
+      <obj_property name="ObjectShortName">rp_rx_pkt_count[15:0]</obj_property>
+   </wvobject>
+   <wvobject type="group" fp_name="group_rp_tx">
+      <obj_property name="label">RP_TX (RP -&gt; EP)</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+      <wvobject type="logic" fp_name="/top_uvm_tb/rp_user_clk">
+         <obj_property name="ElementShortName">rp_user_clk</obj_property>
+         <obj_property name="ObjectShortName">rp_user_clk</obj_property>
+      </wvobject>
+      <wvobject type="logic" fp_name="/top_uvm_tb/rp_tx_tvalid">
+         <obj_property name="ElementShortName">rp_tx_tvalid</obj_property>
+         <obj_property name="ObjectShortName">rp_tx_tvalid</obj_property>
+      </wvobject>
+      <wvobject type="logic" fp_name="/top_uvm_tb/rp_tx_tready">
+         <obj_property name="ElementShortName">rp_tx_tready</obj_property>
+         <obj_property name="ObjectShortName">rp_tx_tready</obj_property>
+      </wvobject>
+      <wvobject type="logic" fp_name="/top_uvm_tb/rp_tx_tlast">
+         <obj_property name="ElementShortName">rp_tx_tlast</obj_property>
+         <obj_property name="ObjectShortName">rp_tx_tlast</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/top_uvm_tb/rp_tx_tkeep">
+         <obj_property name="ElementShortName">rp_tx_tkeep[7:0]</obj_property>
+         <obj_property name="ObjectShortName">rp_tx_tkeep[7:0]</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/top_uvm_tb/rp_tx_tdata">
+         <obj_property name="ElementShortName">rp_tx_tdata[63:0]</obj_property>
+         <obj_property name="ObjectShortName">rp_tx_tdata[63:0]</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject type="group" fp_name="group_ep_rx">
+      <obj_property name="label">EP_RX (RP -&gt; EP)</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+      <wvobject type="logic" fp_name="/top_uvm_tb/ep_user_clk">
+         <obj_property name="ElementShortName">ep_user_clk</obj_property>
+         <obj_property name="ObjectShortName">ep_user_clk</obj_property>
+      </wvobject>
+      <wvobject type="logic" fp_name="/top_uvm_tb/ep_rx_tvalid">
+         <obj_property name="ElementShortName">ep_rx_tvalid</obj_property>
+         <obj_property name="ObjectShortName">ep_rx_tvalid</obj_property>
+      </wvobject>
+      <wvobject type="logic" fp_name="/top_uvm_tb/ep_rx_tready">
+         <obj_property name="ElementShortName">ep_rx_tready</obj_property>
+         <obj_property name="ObjectShortName">ep_rx_tready</obj_property>
+      </wvobject>
+      <wvobject type="logic" fp_name="/top_uvm_tb/ep_rx_tlast">
+         <obj_property name="ElementShortName">ep_rx_tlast</obj_property>
+         <obj_property name="ObjectShortName">ep_rx_tlast</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/top_uvm_tb/ep_rx_tkeep">
+         <obj_property name="ElementShortName">ep_rx_tkeep[7:0]</obj_property>
+         <obj_property name="ObjectShortName">ep_rx_tkeep[7:0]</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/top_uvm_tb/ep_rx_tdata">
+         <obj_property name="ElementShortName">ep_rx_tdata[63:0]</obj_property>
+         <obj_property name="ObjectShortName">ep_rx_tdata[63:0]</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/top_uvm_tb/ep_rx_dw0">
+         <obj_property name="ElementShortName">ep_rx_dw0[31:0]</obj_property>
+         <obj_property name="ObjectShortName">ep_rx_dw0[31:0]</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/top_uvm_tb/ep_rx_dw1">
+         <obj_property name="ElementShortName">ep_rx_dw1[31:0]</obj_property>
+         <obj_property name="ObjectShortName">ep_rx_dw1[31:0]</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/top_uvm_tb/ep_rx_dw2">
+         <obj_property name="ElementShortName">ep_rx_dw2[31:0]</obj_property>
+         <obj_property name="ObjectShortName">ep_rx_dw2[31:0]</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/top_uvm_tb/ep_rx_dw3">
+         <obj_property name="ElementShortName">ep_rx_dw3[31:0]</obj_property>
+         <obj_property name="ObjectShortName">ep_rx_dw3[31:0]</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/top_uvm_tb/ep_rx_dw4">
+         <obj_property name="ElementShortName">ep_rx_dw4[31:0]</obj_property>
+         <obj_property name="ObjectShortName">ep_rx_dw4[31:0]</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject type="group" fp_name="group_ep_tx">
+      <obj_property name="label">EP_TX (EP -&gt; RP)</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+      <wvobject type="logic" fp_name="/top_uvm_tb/ep_user_clk">
+         <obj_property name="ElementShortName">ep_user_clk</obj_property>
+         <obj_property name="ObjectShortName">ep_user_clk</obj_property>
+      </wvobject>
+      <wvobject type="logic" fp_name="/top_uvm_tb/ep_tx_tvalid">
+         <obj_property name="ElementShortName">ep_tx_tvalid</obj_property>
+         <obj_property name="ObjectShortName">ep_tx_tvalid</obj_property>
+      </wvobject>
+      <wvobject type="logic" fp_name="/top_uvm_tb/ep_tx_tready">
+         <obj_property name="ElementShortName">ep_tx_tready</obj_property>
+         <obj_property name="ObjectShortName">ep_tx_tready</obj_property>
+      </wvobject>
+      <wvobject type="logic" fp_name="/top_uvm_tb/ep_tx_tlast">
+         <obj_property name="ElementShortName">ep_tx_tlast</obj_property>
+         <obj_property name="ObjectShortName">ep_tx_tlast</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/top_uvm_tb/ep_tx_tkeep">
+         <obj_property name="ElementShortName">ep_tx_tkeep[7:0]</obj_property>
+         <obj_property name="ObjectShortName">ep_tx_tkeep[7:0]</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/top_uvm_tb/ep_tx_tdata">
+         <obj_property name="ElementShortName">ep_tx_tdata[63:0]</obj_property>
+         <obj_property name="ObjectShortName">ep_tx_tdata[63:0]</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject type="group" fp_name="group_rp_rx">
+      <obj_property name="label">RP_RX (EP -&gt; RP)</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+      <wvobject type="logic" fp_name="/top_uvm_tb/rp_user_clk">
+         <obj_property name="ElementShortName">rp_user_clk</obj_property>
+         <obj_property name="ObjectShortName">rp_user_clk</obj_property>
+      </wvobject>
+      <wvobject type="logic" fp_name="/top_uvm_tb/rp_rx_tvalid">
+         <obj_property name="ElementShortName">rp_rx_tvalid</obj_property>
+         <obj_property name="ObjectShortName">rp_rx_tvalid</obj_property>
+      </wvobject>
+      <wvobject type="logic" fp_name="/top_uvm_tb/rp_rx_tready">
+         <obj_property name="ElementShortName">rp_rx_tready</obj_property>
+         <obj_property name="ObjectShortName">rp_rx_tready</obj_property>
+      </wvobject>
+      <wvobject type="logic" fp_name="/top_uvm_tb/rp_rx_tlast">
+         <obj_property name="ElementShortName">rp_rx_tlast</obj_property>
+         <obj_property name="ObjectShortName">rp_rx_tlast</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/top_uvm_tb/rp_rx_tkeep">
+         <obj_property name="ElementShortName">rp_rx_tkeep[7:0]</obj_property>
+         <obj_property name="ObjectShortName">rp_rx_tkeep[7:0]</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/top_uvm_tb/rp_rx_tdata">
+         <obj_property name="ElementShortName">rp_rx_tdata[63:0]</obj_property>
+         <obj_property name="ObjectShortName">rp_rx_tdata[63:0]</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/top_uvm_tb/rp_rx_dw0">
+         <obj_property name="ElementShortName">rp_rx_dw0[31:0]</obj_property>
+         <obj_property name="ObjectShortName">rp_rx_dw0[31:0]</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/top_uvm_tb/rp_rx_dw1">
+         <obj_property name="ElementShortName">rp_rx_dw1[31:0]</obj_property>
+         <obj_property name="ObjectShortName">rp_rx_dw1[31:0]</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/top_uvm_tb/rp_rx_dw2">
+         <obj_property name="ElementShortName">rp_rx_dw2[31:0]</obj_property>
+         <obj_property name="ObjectShortName">rp_rx_dw2[31:0]</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/top_uvm_tb/rp_rx_dw3">
+         <obj_property name="ElementShortName">rp_rx_dw3[31:0]</obj_property>
+         <obj_property name="ObjectShortName">rp_rx_dw3[31:0]</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/top_uvm_tb/rp_rx_dw4">
+         <obj_property name="ElementShortName">rp_rx_dw4[31:0]</obj_property>
+         <obj_property name="ObjectShortName">rp_rx_dw4[31:0]</obj_property>
+      </wvobject>
+   </wvobject>
+</wave_config>
